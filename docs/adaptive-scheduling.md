@@ -88,3 +88,7 @@ Each plan item has a learner-facing `reason` so the UI can answer “Why is this
 ## Determinism
 
 Given the same stored learning state, `AdaptiveLearningService` returns the same workload and priority scores. Randomness may be used only for presentation details such as option order, not for core learning decisions.
+
+## Review interval safety bound
+
+A product-level maximum of 365 days bounds new SRS intervals and stability. Again still schedules a ten-minute retry. Existing stored due dates are not rewritten; the bound applies on the next review. This is a conservative engineering policy, not a validated learning-science optimum.

@@ -25,7 +25,7 @@ trên hosting. [Phạm vi kiểm tra](docs/portfolio-verification.md) ghi riêng
 ## Chức năng
 
 - Quản lý book, bài học, bộ từ và thư mục.
-- Ôn flashcard theo SRS, lưu tiến độ riêng cho từng tài khoản.
+- Ôn flashcard theo SRS, lưu tiến độ riêng cho từng tài khoản. Lịch ôn mới tối đa 365 ngày.
 - Luyện nhớ từ, điền từ vào câu, nghe và viết lại.
 - Ghi chú, tự đặt câu và tìm kiếm trong sổ tay học tập.
 - Lập kế hoạch ôn theo thẻ đến hạn, độ chính xác và lỗi thường gặp.
