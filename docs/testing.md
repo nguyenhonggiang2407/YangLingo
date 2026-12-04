@@ -56,3 +56,7 @@ Sau một thay đổi giao diện, thử một lượt học trên máy tính v�
 chọn bài, nhập câu trả lời, xem đáp án, tạm dừng, tải lại và tiếp tục.
 Kiểm tra thêm việc đổi tài khoản khi còn yêu cầu đang tải.
 Ghi riêng kết quả kiểm tra mã nguồn, database và trình duyệt để biết phần nào đã được thử.
+
+## CI
+
+The quality workflow checks PHP syntax, SRS, adaptive planning and selected JS syntax without production credentials. Database, import and browser acceptance are separate; a green workflow is not full application verification.
